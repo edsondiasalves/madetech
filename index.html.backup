@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MadeTech — Engenharia de Software Mobile & Soluções Nativas</title>
   <meta name="description" content="A MadeTech é um estúdio de engenharia mobile especializado no desenvolvimento de aplicações nativas robustas, seguras e multiplataforma para utilizadores globais.">
-  <meta name="keywords" content="MadeTech, Engenharia Mobile, Software Nativo, Best Gym, Scrutinium, Android, Kotlin Multiplatform, Soluções Empresariais">
+  <meta name="keywords" content="MadeTech, Engenharia Mobile, Software Nativo, Best Gym, Diribitor, Android, Kotlin Multiplatform, Soluções Empresariais">
   <meta name="author" content="MadeTech Software Engineering">
 
   <!-- Open Graph / Social Media -->
@@ -62,7 +62,7 @@
       <ul class="nav-links">
         <li><a href="#home" class="nav-link" data-i18n="nav.home">Início</a></li>
         <li><a href="#bestgym" class="nav-link" data-i18n="nav.bestgym">Best Gym</a></li>
-        <li><a href="#scrutinium" class="nav-link" data-i18n="nav.scrutinium">Scrutinium</a></li>
+        <li><a href="#scrutinium" class="nav-link" data-i18n="nav.scrutinium">Diribitor</a></li>
         <li><a href="#about" class="nav-link" data-i18n="nav.about">Sobre Nós</a></li>
       </ul>
 
@@ -104,7 +104,7 @@
 
       <div class="hero-ctas">
         <a href="#bestgym" class="btn btn-primary" data-i18n="hero.cta.gym">Explorar Best Gym</a>
-        <a href="#scrutinium" class="btn btn-secondary" data-i18n="hero.cta.scrutinium">Descobrir Scrutinium</a>
+        <a href="#scrutinium" class="btn btn-secondary" data-i18n="hero.cta.scrutinium">Descobrir Diribitor</a>
       </div>
 
       <!-- Stats Counter Strip -->
@@ -191,17 +191,17 @@
     </div>
   </section>
 
-  <!-- Product 2: Scrutinium Section -->
+  <!-- Product 2: Diribitor Section -->
   <section id="scrutinium" class="section">
     <div class="container">
       <div class="product-showcase reverse">
         <!-- Info Column -->
         <div class="product-info">
           <div class="product-header-inline">
-            <img src="/assets/scrutinium-icon.png" alt="Scrutinium App Icon" class="product-app-icon">
+            <img src="/assets/diribitor-icon.png" alt="Diribitor App Icon" class="product-app-icon">
             <div class="product-meta-title">
               <span class="section-badge" style="color: var(--color-lime);" data-i18n="scrutinium.badge">Opinião Pública & Estatística Viva</span>
-              <h3>Scrutinium</h3>
+              <h3>Diribitor</h3>
               <p>Android & iOS</p>
             </div>
           </div>
@@ -239,7 +239,7 @@
             <a href="https://play.google.com/store/apps/details?id=com.scrutinium.app" target="_blank" rel="noopener" class="badge-playstore">
               <img src="/assets/google-play-badge.svg" alt="Disponível no Google Play">
             </a>
-            <a href="/scrutinium-details.html" class="btn btn-secondary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">
+            <a href="/diribitor-details.html" class="btn btn-secondary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">
               Ver Todas as Funcionalidades →
             </a>
           </div>
@@ -310,7 +310,7 @@
           <h4>Aplicações</h4>
           <ul>
             <li><a href="#bestgym">Best Gym (Android)</a></li>
-            <li><a href="#scrutinium">Scrutinium (Android)</a></li>
+            <li><a href="#scrutinium">Diribitor (Android)</a></li>
           </ul>
         </div>
 
@@ -346,9 +346,9 @@
         <h3 data-i18n="privacy.title">Termos & Política de Privacidade MadeTech</h3>
       </div>
       <div class="modal-body">
-        <p data-i18n="privacy.intro">A MadeTech valoriza a sua privacidade. Esta política descreve como as nossas aplicações (Best Gym e Scrutinium) tratam os seus dados.</p>
+        <p data-i18n="privacy.intro">A MadeTech valoriza a sua privacidade. Esta política descreve como as nossas aplicações (Best Gym e Diribitor) tratam os seus dados.</p>
         <h4 data-i18n="privacy.sec1.title">1. Recolha de Dados Minimalista</h4>
-        <p data-i18n="privacy.sec1.text">Apenas recolhemos os dados estritamente necessários para o funcionamento dos serviços. O Scrutinium permite votação anónima e o Best Gym utiliza a sua localização apenas localmente para mostrar academias próximas.</p>
+        <p data-i18n="privacy.sec1.text">Apenas recolhemos os dados estritamente necessários para o funcionamento dos serviços. O Diribitor permite votação anónima e o Best Gym utiliza a sua localização apenas localmente para mostrar academias próximas.</p>
         <h4 data-i18n="privacy.sec2.title">2. Segurança & Autenticação</h4>
         <p data-i18n="privacy.sec2.text">A autenticação (quando utilizada) é efetuada via fornecedores seguros como Google e Microsoft. Não armazenamos palavras-passe nos nossos servidores.</p>
         <h4 data-i18n="privacy.sec3.title">3. Contacto & Suporte</h4>

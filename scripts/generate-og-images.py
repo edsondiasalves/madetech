@@ -102,17 +102,17 @@ def make(fname, title, subtitle, icon_path=None, accent=SKY):
 
 make("madetech-og.png",
      "Apps Mobile Nativas para Android e iOS",
-     "Estúdio indie português. Kotlin Multiplatform: Best Gym, Scrutinium e SMAS. Grátis e privadas por design.")
+     "Estúdio indie português. Kotlin Multiplatform: Best Gym, Diribitor e SMAS. Grátis e privadas por design.")
 
 make("bestgym-og.png",
      "Best Gym — Encontra o teu ginásio ideal",
      "Mapa em tempo real, 19 critérios de avaliação e notas unificadas comunidade + Google Reviews.",
      icon_path=os.path.join(ASSETS, "bestgym-icon.png"), accent=LIME)
 
-make("scrutinium-og.png",
-     "Scrutinium — O pulso da sociedade",
+make("diribitor-og.png",
+     "Diribitor — O pulso da sociedade",
      "A Pergunta do Dia com resultados ao vivo e demografia por género, idade e continente.",
-     icon_path=os.path.join(ASSETS, "scrutinium-icon.png"), accent=(244, 114, 182))
+     icon_path=os.path.join(ASSETS, "diribitor-icon.png"), accent=(244, 114, 182))
 
 make("smas-og.png",
      "SMAS Almada — Gestão digital da água",

@@ -4,7 +4,7 @@ export const translations = {
     'nav.home': 'Início',
     'nav.bestgym': 'Best Gym',
     'nav.bestgym.details': 'Detalhes',
-    'nav.scrutinium': 'Scrutinium',
+    'nav.scrutinium': 'Diribitor',
     'nav.tugazenship': 'Tugazenship',
     'nav.smas': 'SMAS',
     'nav.about': 'Empresa',
@@ -13,7 +13,7 @@ export const translations = {
     'nav.back.home': '← Voltar ao Início',
     'nav.back_home': '← Voltar ao Início',
     'nav.view_bestgym': 'Ver Best Gym',
-    'nav.view_scrutinium': 'Ver Scrutinium',
+    'nav.view_scrutinium': 'Ver Diribitor',
     'nav.view_tugazenship': 'Ver Tugazenship',
     'nav.view_smas': 'Ver SMAS',
 
@@ -34,9 +34,9 @@ export const translations = {
     // Hero
     'hero.badge': 'Estúdio de Engenharia & Desenvolvimento Mobile',
     'hero.title': 'Apps Mobile Nativas para <span class="gradient-text">Android e iOS</span>',
-    'hero.subtitle': 'Estúdio de apps nativas Kotlin Multiplatform. Best Gym (ginásios), Scrutinium (opinião pública), SMAS (água/saneamento). Grátis, privadas, Made in Portugal.',
+    'hero.subtitle': 'Estúdio de apps nativas Kotlin Multiplatform. Best Gym (ginásios), Diribitor (opinião pública), SMAS (água/saneamento). Grátis, privadas, Made in Portugal.',
     'hero.cta.gym': 'Explorar Best Gym',
-    'hero.cta.scrutinium': 'Descobrir Scrutinium',
+    'hero.cta.scrutinium': 'Descobrir Diribitor',
     
     // Stats
     'stats.native': 'Arquitetura Nativa Multiplataforma',
@@ -215,19 +215,19 @@ export const translations = {
     // Related Apps
     'gym.related.title': 'Outras Apps MadeTech',
     'gym.related.desc': 'Descobre o ecossistema completo de apps nativas MadeTech',
-    'gym.related.scrutinium.title': 'Scrutinium',
+    'gym.related.scrutinium.title': 'Diribitor',
     'gym.related.scrutinium.desc': 'A Pergunta do Dia que mede o pulso da sociedade. Estatística demográfica em tempo real por género, idade, continente e orientação política. Privacidade total.',
     'gym.related.smas.title': 'SMAS Almada',
     'gym.related.smas.desc': 'Gestão digital de contas de água e saneamento: faturas, pagamentos Multibanco, leituras de contador, dados de contrato. Kotlin Multiplatform + ASP.NET Core 9.',
 
-    // Scrutinium Section & Landing
+    // Diribitor Section & Landing
     'scrutinium.badge': 'Plataforma de Opinião Pública & Métricas Estatísticas',
     'scrutinium.title': 'Análise Estatística em Tempo Real e Pulso da Sociedade',
     'scrutinium.desc': 'Plataforma analítica para recolha e cruzamento demográfico da opinião pública com dados agregados em tempo real.',
     'scrutinium.cta': 'Disponível na Google Play Store',
     'scrutinium.landing.badge': 'Opinião Pública & Estatística',
-    'scrutinium.landing.title': 'Scrutinium',
-    'scrutinium.landing.subtitle': 'Saiba como o Scrutinium mede o pulso da sociedade através da Pergunta do Dia com estatística transparente e demografia em tempo real.',
+    'scrutinium.landing.title': 'Diribitor',
+    'scrutinium.landing.subtitle': 'Saiba como o Diribitor mede o pulso da sociedade através da Pergunta do Dia com estatística transparente e demografia em tempo real.',
     'scrutinium.landing.features.title': 'Funcionalidades Principais',
     'scrutinium.landing.features.desc': 'Estatística transparente, segura e focada na comunidade.',
     'scrutinium.landing.feat1.title': 'Pergunta do Dia',
@@ -244,12 +244,12 @@ export const translations = {
     'scrutinium.landing.feat6.desc': 'Sem recolha de dados pessoais identificáveis. Os votos são agregados e protegidos por cifragem sem associação direta à identidade do utilizador.',
     'scrutinium.landing.tech.title': 'Arquitetura & Tecnologia',
     'scrutinium.landing.tech.desc': 'Construído com a stack Compose Multiplatform (Kotlin) para máxima performance nativa no Android e iOS.',
-    'scrutinium.landing.comp.title': 'Scrutinium vs. Outras Formas de Opinião',
-    'scrutinium.landing.comp.desc': 'Por que o Scrutinium é único para medir a opinião pública',
+    'scrutinium.landing.comp.title': 'Diribitor vs. Outras Formas de Opinião',
+    'scrutinium.landing.comp.desc': 'Por que o Diribitor é único para medir a opinião pública',
     'scrutinium.landing.test.title': 'O que diz a comunidade',
-    'scrutinium.landing.test.desc': 'Milhares de utilizadores participam diariamente no Scrutinium',
+    'scrutinium.landing.test.desc': 'Milhares de utilizadores participam diariamente no Diribitor',
     'scrutinium.landing.faq.title': 'Perguntas Frequentes',
-    'scrutinium.landing.faq.desc': 'Tudo sobre o Scrutinium e a tua privacidade',
+    'scrutinium.landing.faq.desc': 'Tudo sobre o Diribitor e a tua privacidade',
     'scrutinium.landing.related.title': 'Outras Apps MadeTech',
     'scrutinium.landing.related.desc': 'O ecossistema completo de apps nativas MadeTech',
 
@@ -490,15 +490,15 @@ export const translations = {
     'footer.applications': 'Aplicações',
     'footer.legal': 'Legal',
     'footer.bestgym': 'Best Gym (Android)',
-    'footer.scrutinium': 'Scrutinium (Android)',
+    'footer.scrutinium': 'Diribitor (Android)',
     'footer.smas': 'SMAS (Android)',
     'footer.googleplay': 'Google Play Store',
     
     // Privacy Modal
     'privacy.title': 'Política de Privacidade & Conformidade MadeTech',
-    'privacy.intro': 'A MadeTech compromete-se com a máxima transparência e proteção de dados nas suas aplicações (Best Gym e Scrutinium).',
+    'privacy.intro': 'A MadeTech compromete-se com a máxima transparência e proteção de dados nas suas aplicações (Best Gym e Diribitor).',
     'privacy.sec1.title': '1. Princípio da Minimização de Dados',
-    'privacy.sec1.text': 'Apenas são processados os dados estritamente necessários para o funcionamento dos serviços. O Scrutinium utiliza cifragem anónima de voto e o Best Gym restringe a geolocalização ao âmbito local.',
+    'privacy.sec1.text': 'Apenas são processados os dados estritamente necessários para o funcionamento dos serviços. O Diribitor utiliza cifragem anónima de voto e o Best Gym restringe a geolocalização ao âmbito local.',
     'privacy.sec2.title': '2. Autenticação & Infraestrutura Segura',
     'privacy.sec2.text': 'A gestão de acessos é assegurada através de fornecedores certificados (Google Cloud Identity e Microsoft Azure AD). Não mantemos registos de credenciais nos nossos servidores.',
     'privacy.sec3.title': '3. Suporte & Exercício de Direitos',
@@ -520,7 +520,7 @@ export const translations = {
     'nav.home': 'Início',
     'nav.bestgym': 'Best Gym',
     'nav.bestgym.details': 'Detalhes',
-    'nav.scrutinium': 'Scrutinium',
+    'nav.scrutinium': 'Diribitor',
     'nav.tugazenship': 'Tugazenship',
     'nav.smas': 'SMAS',
     'nav.about': 'Empresa',
@@ -529,7 +529,7 @@ export const translations = {
     'nav.back.home': '← Voltar ao Início',
     'nav.back_home': '← Voltar ao Início',
     'nav.view_bestgym': 'Ver Best Gym',
-    'nav.view_scrutinium': 'Ver Scrutinium',
+    'nav.view_scrutinium': 'Ver Diribitor',
     'nav.view_tugazenship': 'Ver Tugazenship',
     'nav.view_smas': 'Ver SMAS',
 
@@ -552,7 +552,7 @@ export const translations = {
     'hero.title': 'Apps Mobile Nativas para <span class="gradient-text">Android e iOS</span>',
     'hero.subtitle': 'Desenvolvemos soluções nativas de alta performance, segurança rigorosa e arquitetura escalável para usuários globais na Google Play Store.',
     'hero.cta.gym': 'Explorar Best Gym',
-    'hero.cta.scrutinium': 'Descobrir Scrutinium',
+    'hero.cta.scrutinium': 'Descobrir Diribitor',
     
     // Stats
     'stats.native': 'Arquitetura Nativa Multiplataforma',
@@ -731,19 +731,19 @@ export const translations = {
     // Related Apps
     'gym.related.title': 'Outras Apps MadeTech',
     'gym.related.desc': 'Descubra o ecossistema completo de apps nativas MadeTech',
-    'gym.related.scrutinium.title': 'Scrutinium',
+    'gym.related.scrutinium.title': 'Diribitor',
     'gym.related.scrutinium.desc': 'A Pergunta do Dia que mede o pulso da sociedade. Estatística demográfica em tempo real por gênero, idade, continente e orientação política. Privacidade total.',
     'gym.related.smas.title': 'SMAS Almada',
     'gym.related.smas.desc': 'Gestão digital de contas de água e saneamento: faturas, pagamentos Multibanco, leituras de contador, dados de contrato. Kotlin Multiplatform + ASP.NET Core 9.',
 
-    // Scrutinium Section & Landing
+    // Diribitor Section & Landing
     'scrutinium.badge': 'Plataforma de Opinião Pública & Métricas Estatísticas',
     'scrutinium.title': 'Análise Estatística em Tempo Real e Pulso da Sociedade',
     'scrutinium.desc': 'Plataforma analítica para coleta e cruzamento demográfico da opinião pública com dados agregados em tempo real.',
     'scrutinium.cta': 'Disponível no Google Play',
     'scrutinium.landing.badge': 'Opinião Pública & Estatística',
-    'scrutinium.landing.title': 'Scrutinium',
-    'scrutinium.landing.subtitle': 'Saiba como o Scrutinium mede o pulso da sociedade através da Pergunta do Dia com estatística transparente e demografia em tempo real.',
+    'scrutinium.landing.title': 'Diribitor',
+    'scrutinium.landing.subtitle': 'Saiba como o Diribitor mede o pulso da sociedade através da Pergunta do Dia com estatística transparente e demografia em tempo real.',
     'scrutinium.landing.features.title': 'Funcionalidades Principais',
     'scrutinium.landing.features.desc': 'Estatística transparente, segura e focada na comunidade.',
     'scrutinium.landing.feat1.title': 'Pergunta do Dia',
@@ -760,12 +760,12 @@ export const translations = {
     'scrutinium.landing.feat6.desc': 'Sem coleta de dados pessoais identificáveis. Os votos são agregados e protegidos por criptografia sem associação direta à identidade do usuário.',
     'scrutinium.landing.tech.title': 'Arquitetura & Tecnologia',
     'scrutinium.landing.tech.desc': 'Construído com a stack Compose Multiplatform (Kotlin) para máxima performance nativa no Android e iOS.',
-    'scrutinium.landing.comp.title': 'Scrutinium vs. Outras Formas de Opinião',
-    'scrutinium.landing.comp.desc': 'Por que o Scrutinium é único para medir a opinião pública',
+    'scrutinium.landing.comp.title': 'Diribitor vs. Outras Formas de Opinião',
+    'scrutinium.landing.comp.desc': 'Por que o Diribitor é único para medir a opinião pública',
     'scrutinium.landing.test.title': 'O que diz a comunidade',
-    'scrutinium.landing.test.desc': 'Milhares de usuários participam diariamente no Scrutinium',
+    'scrutinium.landing.test.desc': 'Milhares de usuários participam diariamente no Diribitor',
     'scrutinium.landing.faq.title': 'Perguntas Frequentes',
-    'scrutinium.landing.faq.desc': 'Tudo sobre o Scrutinium e a sua privacidade',
+    'scrutinium.landing.faq.desc': 'Tudo sobre o Diribitor e a sua privacidade',
     'scrutinium.landing.related.title': 'Outras Apps MadeTech',
     'scrutinium.landing.related.desc': 'O ecossistema completo de apps nativas MadeTech',
 
@@ -1006,9 +1006,9 @@ export const translations = {
 
     // Privacy Modal
     'privacy.title': 'Política de Privacidade & Conformidade MadeTech',
-    'privacy.intro': 'A MadeTech se compromete com a máxima transparência e proteção de dados em seus aplicativos (Best Gym e Scrutinium).',
+    'privacy.intro': 'A MadeTech se compromete com a máxima transparência e proteção de dados em seus aplicativos (Best Gym e Diribitor).',
     'privacy.sec1.title': '1. Princípio da Minimização de Dados',
-    'privacy.sec1.text': 'Apenas são processados os dados estritamente necessários para o funcionamento dos serviços. O Scrutinium utiliza criptografia anônima de voto e o Best Gym restringe a geolocalização ao âmbito local.',
+    'privacy.sec1.text': 'Apenas são processados os dados estritamente necessários para o funcionamento dos serviços. O Diribitor utiliza criptografia anônima de voto e o Best Gym restringe a geolocalização ao âmbito local.',
     'privacy.sec2.title': '2. Autenticação & Infraestrutura Segura',
     'privacy.sec2.text': 'A gestão de acessos é assegurada através de provedores certificados (Google Cloud Identity e Microsoft Azure AD). Não mantemos registros de credenciais em nossos servidores.',
     'privacy.sec3.title': '3. Suporte & Exercício de Direitos',
@@ -1030,7 +1030,7 @@ export const translations = {
     'nav.home': 'Home',
     'nav.bestgym': 'Best Gym',
     'nav.bestgym.details': 'Details',
-    'nav.scrutinium': 'Scrutinium',
+    'nav.scrutinium': 'Diribitor',
     'nav.tugazenship': 'Tugazenship',
     'nav.smas': 'SMAS',
     'nav.about': 'Company',
@@ -1039,7 +1039,7 @@ export const translations = {
     'nav.back.home': '← Back to Home',
     'nav.back_home': '← Back to Home',
     'nav.view_bestgym': 'View Best Gym',
-    'nav.view_scrutinium': 'View Scrutinium',
+    'nav.view_scrutinium': 'View Diribitor',
     'nav.view_tugazenship': 'View Tugazenship',
     'nav.view_smas': 'View SMAS',
 
@@ -1062,7 +1062,7 @@ export const translations = {
     'hero.title': 'Native Mobile Apps for <span class="gradient-text">Android and iOS</span>',
     'hero.subtitle': 'Building high-performance native applications, strict data security, and scalable multiplatform architecture for global users.',
     'hero.cta.gym': 'Explore Best Gym',
-    'hero.cta.scrutinium': 'Discover Scrutinium',
+    'hero.cta.scrutinium': 'Discover Diribitor',
     
     // Stats
     'stats.native': 'Native Multiplatform Architecture',
@@ -1129,14 +1129,14 @@ export const translations = {
     'gym.landing.cta.desc': 'Thousands of users trust Best Gym to choose based on real data: ratings, rankings, hours and location. Free, no mandatory registration.',
     'gym.landing.cta.btn': '📱 Download Best Gym free for Android',
 
-    // Scrutinium Section & Landing
+    // Diribitor Section & Landing
     'scrutinium.badge': 'Public Opinion & Statistical Metrics Platform',
     'scrutinium.title': 'Real-Time Statistical Analysis and Society Pulse',
     'scrutinium.desc': 'Analytical platform for collection and demographic cross-referencing of public opinion with real-time aggregated data.',
     'scrutinium.cta': 'Get it on Google Play',
     'scrutinium.landing.badge': 'Public Opinion & Statistics',
-    'scrutinium.landing.title': 'Scrutinium',
-    'scrutinium.landing.subtitle': 'Learn how Scrutinium measures the pulse of society through the Question of the Day with transparent statistics and real-time demographics.',
+    'scrutinium.landing.title': 'Diribitor',
+    'scrutinium.landing.subtitle': 'Learn how Diribitor measures the pulse of society through the Question of the Day with transparent statistics and real-time demographics.',
     'scrutinium.landing.features.title': 'Key Features',
     'scrutinium.landing.features.desc': 'Transparent, secure statistics focused on the community.',
     'scrutinium.landing.feat1.title': 'Question of the Day',
@@ -1153,12 +1153,12 @@ export const translations = {
     'scrutinium.landing.feat6.desc': 'No collection of personally identifiable data. Votes are aggregated and protected by encryption without direct association to user identity.',
     'scrutinium.landing.tech.title': 'Architecture & Technology',
     'scrutinium.landing.tech.desc': 'Built with the Compose Multiplatform (Kotlin) stack for maximum native performance on Android and iOS.',
-    'scrutinium.landing.comp.title': 'Scrutinium vs. Other Forms of Opinion',
-    'scrutinium.landing.comp.desc': 'Why Scrutinium is unique for measuring public opinion',
+    'scrutinium.landing.comp.title': 'Diribitor vs. Other Forms of Opinion',
+    'scrutinium.landing.comp.desc': 'Why Diribitor is unique for measuring public opinion',
     'scrutinium.landing.test.title': 'What the community says',
-    'scrutinium.landing.test.desc': 'Thousands of users participate daily in Scrutinium',
+    'scrutinium.landing.test.desc': 'Thousands of users participate daily in Diribitor',
     'scrutinium.landing.faq.title': 'Frequently Asked Questions',
-    'scrutinium.landing.faq.desc': 'Everything about Scrutinium and your privacy',
+    'scrutinium.landing.faq.desc': 'Everything about Diribitor and your privacy',
     'scrutinium.landing.related.title': 'Other MadeTech Apps',
     'scrutinium.landing.related.desc': 'The complete ecosystem of native MadeTech apps',
 
@@ -1253,7 +1253,7 @@ export const translations = {
     'smas.landing.faq5.q': 'Does the app work on iOS?',
     'smas.landing.faq5.a': 'Yes! There are two versions: (1) Native Android (Jetpack Compose + Hilt + Retrofit) and (2) Kotlin Multiplatform with Compose Multiplatform sharing ~90% of code with native SwiftUI UI on iOS. Both use the same ASP.NET Core 9 backend.',
 
-    // Scrutinium Testimonials
+    // Diribitor Testimonials
     'scrutinium.landing.test.1': 'I love seeing how opinion changes by age and gender. The remote work question showed a fascinating generational divide — 86% of 18-24 in favor vs 52% of 45+. Real data, not Twitter opinions.',
     'scrutinium.landing.test.1.author': 'Lisbon • Social researcher',
     'scrutinium.landing.test.2': 'Finally a place where I can vote anonymously and see serious results. Privacy is real — I\'ve used guest mode for months. The history lets me see how opinion on AI changed drastically in 2 years.',
@@ -1261,9 +1261,9 @@ export const translations = {
     'scrutinium.landing.test.3': 'The feature to vote on tomorrow\'s question is brilliant. I feel my voice counts in setting the agenda. I suggested a question about AI in education and it became the Question of the Day the following week!',
     'scrutinium.landing.test.3.author': 'Coimbra • University student',
 
-    // Scrutinium FAQ
-    'scrutinium.landing.faq1.q': 'Is Scrutinium really 100% free and ad-free?',
-    'scrutinium.landing.faq1.a': 'Yes! Zero costs, zero ads, zero tracking. Scrutinium is a MadeTech public utility project to democratize access to reliable public opinion data. MadeTech\'s business model comes from B2B apps (like SMAS) and custom projects, not from your data.',
+    // Diribitor FAQ
+    'scrutinium.landing.faq1.q': 'Is Diribitor really 100% free and ad-free?',
+    'scrutinium.landing.faq1.a': 'Yes! Zero costs, zero ads, zero tracking. Diribitor is a MadeTech public utility project to democratize access to reliable public opinion data. MadeTech\'s business model comes from B2B apps (like SMAS) and custom projects, not from your data.',
     'scrutinium.landing.faq2.q': 'How is vote anonymity guaranteed?',
     'scrutinium.landing.faq2.a': 'Three layers: (1) End-to-end vote encryption — not even MadeTech sees your individual vote, only the aggregate. (2) Identity separation — your profile (if authenticated) is never linked to your vote in the database. (3) Guest Mode — vote without any account, zero personal data. Results show only aggregated percentages.',
     'scrutinium.landing.faq3.q': 'Who chooses the Question of the Day?',
@@ -1275,7 +1275,7 @@ export const translations = {
     'scrutinium.landing.faq6.q': 'Is data available for researchers?',
     'scrutinium.landing.faq6.a': 'Yes, for legitimate academic research. Contact us at research@madetech.pt with project description, institution and ethical framework. We provide anonymized and aggregated datasets (CSV/JSON) under responsible use agreement. Free for public universities.',
 
-    // Scrutinium Related Apps
+    // Diribitor Related Apps
     'scrutinium.landing.related.title': 'Other MadeTech Apps',
     'scrutinium.landing.related.desc': 'The complete ecosystem of native MadeTech apps',
     'scrutinium.landing.related.gym.title': 'Best Gym',
@@ -1317,7 +1317,7 @@ export const translations = {
     // Tugazenship Related Apps
     'tugazenship.landing.related.title': 'Other MadeTech Apps',
     'tugazenship.landing.related.desc': 'The complete ecosystem of native MadeTech apps',
-    'tugazenship.landing.related.scrutinium.title': 'Scrutinium',
+    'tugazenship.landing.related.scrutinium.title': 'Diribitor',
     'tugazenship.landing.related.scrutinium.desc': 'The Question of the Day that measures public opinion with live demographic breakdown (gender, age, political orientation), community voting and 100% private.',
     'tugazenship.landing.related.gym.title': 'Best Gym',
     'tugazenship.landing.related.gym.desc': 'Find your ideal gym with real-time map, 19 criteria, unified Google + community ratings. Rankings by cleanliness, value for money, equipment.',
@@ -1447,7 +1447,7 @@ export const translations = {
     // Related Apps
     'gym.related.title': 'Other MadeTech Apps',
     'gym.related.desc': 'Discover the complete ecosystem of MadeTech native apps',
-    'gym.related.scrutinium.title': 'Scrutinium',
+    'gym.related.scrutinium.title': 'Diribitor',
     'gym.related.scrutinium.desc': 'The Question of the Day that measures society\'s pulse with real-time demographic breakdown by gender, age, continent and political orientation. Total privacy.',
     'gym.related.smas.title': 'SMAS Almada',
     'gym.related.smas.desc': 'Digital water & sanitation management: invoices, Multibanco payments, meter readings, contract data. Kotlin Multiplatform + ASP.NET Core 9.',
@@ -1743,7 +1743,7 @@ export const translations = {
     // Best Gym Related Apps
     'gym.landing.related.title': 'Other MadeTech Apps',
     'gym.landing.related.desc': 'Discover the complete ecosystem of native MadeTech apps',
-    'gym.landing.related.scrutinium.title': 'Scrutinium',
+    'gym.landing.related.scrutinium.title': 'Diribitor',
     'gym.landing.related.scrutinium.desc': 'The Question of the Day that measures public opinion with live demographic breakdown (gender, age, political orientation), community voting and 100% private.',
     'gym.landing.related.smas.title': 'SMAS Almada',
     'gym.landing.related.smas.desc': 'Digital water/sanitation management: invoices, Multibanco payments, readings, contract. Kotlin Multiplatform + ASP.NET Core 9. B2B enterprise grade.',
@@ -1846,7 +1846,7 @@ export const translations = {
     // Tugazenship Google Play button
     'tugazenship.cta': 'View on Google Play →',
 
-    // Scrutinium Google Play button
+    // Diribitor Google Play button
     'scrutinium.cta': 'View on Google Play →',
 
     // SMAS Google Play badge is image, skip
@@ -1862,9 +1862,9 @@ export const translations = {
 
     // Privacy Modal
     'privacy.title': 'MadeTech Privacy Policy & Compliance Notice',
-    'privacy.intro': 'MadeTech is committed to complete transparency and data protection across all applications (Best Gym and Scrutinium).',
+    'privacy.intro': 'MadeTech is committed to complete transparency and data protection across all applications (Best Gym and Diribitor).',
     'privacy.sec1.title': '1. Data Minimization Principle',
-    'privacy.sec1.text': 'We only process data strictly necessary for service operation. Scrutinium uses anonymous vote encryption, and Best Gym restricts geolocation strictly to local proximity lookups.',
+    'privacy.sec1.text': 'We only process data strictly necessary for service operation. Diribitor uses anonymous vote encryption, and Best Gym restricts geolocation strictly to local proximity lookups.',
     'privacy.sec2.title': '2. Authentication & Secure Infrastructure',
     'privacy.sec2.text': 'Access management is powered by certified identity providers (Google Cloud Identity & Microsoft Azure AD). We store no user credentials on our servers.',
     'privacy.sec3.title': '3. Support & Right to Data Erasure',

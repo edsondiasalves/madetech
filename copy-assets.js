@@ -10,6 +10,6 @@ if (!fs.existsSync(destDir)) {
 
 fs.copyFileSync(`${srcDir}/madetech_logo_1786836265172.png`, `${destDir}/madetech-logo.png`);
 fs.copyFileSync(`${srcDir}/bestgym_icon_1786836276384.png`, `${destDir}/bestgym-icon.png`);
-fs.copyFileSync(`${srcDir}/scrutinium_icon_1786836288142.png`, `${destDir}/scrutinium-icon.png`);
+fs.copyFileSync(`${srcDir}/scrutinium_icon_1786836288142.png`, `${destDir}/diribitor-icon.png`);
 
 console.log('Assets copied successfully!');

@@ -16,7 +16,7 @@ Site moderno, esteticamente apelativo, responsivo e profissional para a **MadeTe
   - Suporte a chat no app, favoritos e modo Premium opcional sem anúncios.
 - **Google Play Placeholder**: `https://play.google.com/store/apps/details?id=com.gymreviewer.app`
 
-### 2. Scrutinium (Android & iOS)
+### 2. Diribitor (Android & iOS)
 - **Descrição**: Plataforma de opinião pública com a "Pergunta do Dia" e análise demográfica em tempo real.
 - **Diferenciais**:
   - Pergunta diária única (votar A ou B) com estatísticas globais ao vivo.
@@ -33,7 +33,7 @@ Site moderno, esteticamente apelativo, responsivo e profissional para a **MadeTe
 - **Design System MadeTech**: Estética futurista com glassmorphism, gradientes vibrantes (roxo elétrico `#6366f1`, verde lima `#84cc16`, cyan `#06b6d4`), micro-animações e modo escuro/claro.
 - **Simuladores Interativos de Telemóvel**:
   - *Best Gym*: Marcadores clicáveis no mapa, filtros por critérios de avaliação e notas dinâmicas.
-  - *Scrutinium*: Votação interativa em tempo real (A vs B) com recálculo automático de percentagens e gráficos demográficos.
+  - *Diribitor*: Votação interativa em tempo real (A vs B) com recálculo automático de percentagens e gráficos demográficos.
 - **Internacionalização (i18n)**: Alternância em tempo real entre **Português (PT-PT — Principal)**, **Português (PT-BR)** e **Inglês (EN)**.
 - **SEO de Alta Performance**: Meta tags Open Graph, Twitter Cards e Schema.org JSON-LD para `Organization` e `SoftwareApplication`.
 - **Badges Oficiais**: Google Play Store SVG de alta definição e indicação de App Store.

@@ -27,5 +27,5 @@ def download_playstore_icon(app_id, output_path):
 # Fetch Best Gym
 download_playstore_icon("com.gymreviewer.app", "/home/edson/projects/madetech/public/assets/bestgym-icon.png")
 
-# Fetch Scrutinium
-download_playstore_icon("com.scrutinium.app", "/home/edson/projects/madetech/public/assets/scrutinium-icon.png")
+# Fetch Diribitor
+download_playstore_icon("com.scrutinium.app", "/home/edson/projects/madetech/public/assets/diribitor-icon.png")

@@ -120,6 +120,7 @@ h1, h2, h3, h4 {
 }
 
 .navbar-inner {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -185,6 +186,10 @@ h1, h2, h3, h4 {
   display: flex;
   align-items: center;
   gap: 1rem;
+}
+
+.mobile-nav-toggle {
+  display: none;
 }
 
 /* Hero Section */
@@ -523,9 +528,130 @@ h1, h2, h3, h4 {
 }
 
 @media (max-width: 768px) {
-  .nav-links {
+  .navbar {
+    padding: 0.75rem 0;
+  }
+
+  .navbar.scrolled {
+    padding: 0.65rem 0;
+  }
+
+  .navbar-inner {
+    gap: 0.5rem;
+  }
+
+  .logo-brand {
+    gap: 0.5rem;
+    font-size: 1.1rem;
+  }
+
+  .logo-img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .logo-brand span.studio-tag {
     display: none;
   }
+
+  .mobile-nav-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    order: 3;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    background: var(--bg-surface);
+    color: var(--text-main);
+    font: inherit;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .mobile-nav-toggle:focus-visible,
+  .nav-link:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: calc(100% + 0.75rem);
+    left: 0;
+    right: 0;
+    z-index: 1;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    padding: 0.5rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    background: var(--bg-surface);
+    box-shadow: var(--shadow-dropdown);
+  }
+
+  .navbar.menu-open .nav-links {
+    display: flex;
+  }
+
+  .nav-links .nav-link {
+    display: block;
+    padding: 0.8rem 1rem;
+    border-radius: var(--radius-sm);
+  }
+
+  .nav-links .nav-link:hover,
+  .nav-links .nav-link.active {
+    background: var(--bg-surface-elevated);
+  }
+
+  .nav-actions {
+    order: 2;
+    gap: 0.5rem;
+    margin-left: auto;
+  }
+
+  .lang-btn {
+    padding: 0.45rem 0.6rem;
+  }
+
+  @media (max-width: 380px) {
+    .logo-brand {
+      gap: 0.35rem;
+      font-size: 1rem;
+    }
+
+    .logo-img {
+      width: 30px;
+      height: 30px;
+    }
+
+    .mobile-nav-toggle {
+      flex-basis: 36px;
+      width: 36px;
+      height: 36px;
+    }
+
+    .nav-actions {
+      gap: 0.35rem;
+    }
+
+    .lang-btn {
+      padding: 0.4rem 0.45rem;
+    }
+
+    .theme-toggle-btn {
+      width: 34px;
+      height: 34px;
+    }
+  }
+
   .features-bullets {
     grid-template-columns: 1fr;
   }

@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   initI18n();
   initNavbarScroll();
+  initMobileNavigation();
   initModals();
 });
 
@@ -151,6 +152,61 @@ function initNavbarScroll() {
       navbar.classList.remove('scrolled');
     }
   });
+}
+
+function initMobileNavigation() {
+  const navbar = document.querySelector('.navbar');
+  const navbarInner = navbar?.querySelector('.navbar-inner');
+  const navLinks = navbar?.querySelector('.nav-links');
+  if (!navbar || !navbarInner || !navLinks) return;
+
+  if (!navLinks.id) navLinks.id = 'mobile-nav-links';
+
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  toggle.className = 'mobile-nav-toggle';
+  toggle.setAttribute('aria-controls', navLinks.id);
+  toggle.setAttribute('aria-expanded', 'false');
+  navbarInner.insertBefore(toggle, navLinks);
+
+  const updateToggle = (isOpen) => {
+    const isEnglish = document.documentElement.lang.startsWith('en');
+    toggle.textContent = isOpen ? '×' : '☰';
+    toggle.setAttribute('aria-expanded', String(isOpen));
+    toggle.setAttribute('aria-label', isEnglish
+      ? (isOpen ? 'Close navigation menu' : 'Open navigation menu')
+      : (isOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação'));
+    navbar.classList.toggle('menu-open', isOpen);
+  };
+
+  const closeMenu = () => updateToggle(false);
+
+  toggle.addEventListener('click', () => {
+    updateToggle(toggle.getAttribute('aria-expanded') !== 'true');
+  });
+
+  navLinks.addEventListener('click', (event) => {
+    if (event.target.closest('a')) closeMenu();
+  });
+
+  document.addEventListener('click', (event) => {
+    if (toggle.getAttribute('aria-expanded') === 'true' && !navbar.contains(event.target)) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) closeMenu();
+  });
+
+  updateToggle(false);
 }
 
 /* Modals & Contact Form */
