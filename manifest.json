@@ -1,7 +1,7 @@
 {
   "name": "MadeTech",
   "short_name": "MadeTech",
-  "description": "Estúdio independente de apps mobile nativas: Best Gym, Scrutinium, SMAS",
+  "description": "Estúdio independente de apps mobile nativas: Best Gym, Diribitor, SMAS",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f172a",
