@@ -10,37 +10,67 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 
 object SiteScreenshotData {
-    private val weekHours = listOf(
-        "Monday: 07:00 AM – 11:00 PM",
-        "Tuesday: 07:00 AM – 11:00 PM",
-        "Wednesday: 07:00 AM – 11:00 PM",
-        "Thursday: 07:00 AM – 11:00 PM",
-        "Friday: 07:00 AM – 11:00 PM",
-        "Saturday: 09:00 AM – 07:00 PM",
-        "Sunday: 09:00 AM – 03:00 PM"
+    private val chiadoHours = listOf(
+        "Monday: 07:00 AM – 09:00 PM",
+        "Tuesday: 07:00 AM – 09:00 PM",
+        "Wednesday: 07:00 AM – 09:00 PM",
+        "Thursday: 07:00 AM – 09:00 PM",
+        "Friday: 07:00 AM – 09:00 PM",
+        "Saturday: 08:00 AM – 01:00 PM",
+        "Sunday: Closed"
+    )
+
+    private val gcpHours = listOf(
+        "Monday: 07:00 AM – 10:00 PM",
+        "Tuesday: 07:00 AM – 10:00 PM",
+        "Wednesday: 07:00 AM – 10:00 PM",
+        "Thursday: 07:00 AM – 10:00 PM",
+        "Friday: 07:00 AM – 10:00 PM",
+        "Saturday: 09:00 AM – 08:00 PM",
+        "Sunday: 09:00 AM – 02:00 PM"
+    )
+
+    private val vivaGymHours = listOf(
+        "Monday: 06:00 AM – 11:00 PM",
+        "Tuesday: 06:00 AM – 11:00 PM",
+        "Wednesday: 06:00 AM – 11:00 PM",
+        "Thursday: 06:00 AM – 11:00 PM",
+        "Friday: 06:00 AM – 11:00 PM",
+        "Saturday: 08:30 AM – 08:30 PM",
+        "Sunday: 08:30 AM – 03:00 PM"
+    )
+
+    private val holmesPlaceHours = listOf(
+        "Monday: 06:30 AM – 11:00 PM",
+        "Tuesday: 06:30 AM – 11:00 PM",
+        "Wednesday: 06:30 AM – 11:00 PM",
+        "Thursday: 06:30 AM – 11:00 PM",
+        "Friday: 06:30 AM – 11:00 PM",
+        "Saturday: 09:00 AM – 08:00 PM",
+        "Sunday: 09:00 AM – 06:00 PM"
     )
 
     val gym = Gym(
-        id = "fitness-hut-almada",
-        name = "Fitness Hut Almada",
-        address = "Almada Forum, R. Sérgio Malpique 10 a 14, 2815-500 Almada",
-        website = "https://fitnesshut.pt",
-        phone = null,
+        id = "chiado-training-club",
+        name = "Chiado Training Club",
+        address = "R. Vítor Cordon 43, 1200-483 Lisboa",
+        website = "https://www.chiadotrainingclub.com",
+        phone = "+351 935 422 128",
         rating = 4.7,
-        googleRating = 4.2,
-        reviewCount = 137,
+        googleRating = 4.6,
+        reviewCount = 96,
         type = "gym",
         openState = "Open",
-        city = "Almada",
+        city = "Lisboa",
         country = "Portugal",
-        latitude = 38.6625,
-        longitude = -9.1690,
-        openingHours = weekHours,
+        latitude = 38.7079946,
+        longitude = -9.1410430,
+        openingHours = chiadoHours,
         reviews = listOf(
             GymReview(
                 authorName = "João Silva",
                 rating = 5,
-                text = "Muito bem equipado e com ótimo ambiente. Os treinos de grupo são excelentes.",
+                text = "Estúdio muito cuidado no Chiado, treino personalizado e ambiente calmo.",
                 time = 1764547200000,
                 relativeTimeDescription = "há 2 semanas",
                 type = "user_review",
@@ -49,7 +79,7 @@ object SiteScreenshotData {
             GymReview(
                 authorName = "Marta Costa",
                 rating = 4,
-                text = "Bom ginásio e com bons horários. Ao final da tarde fica bastante cheio.",
+                text = "Excelente acompanhamento e bons horários. Ao final do dia fica mais cheio.",
                 time = 1764115200000,
                 relativeTimeDescription = "há 3 semanas",
                 type = "user_review",
@@ -57,8 +87,8 @@ object SiteScreenshotData {
             ),
             GymReview(
                 authorName = "Ricardo Nunes",
-                rating = 4,
-                text = "Boa localização junto ao Almada Forum e equipamento recente.",
+                rating = 5,
+                text = "Localização perfeita no centro de Lisboa e equipamento recente.",
                 time = 1763510400000,
                 relativeTimeDescription = "há 1 mês",
                 type = "google_review"
@@ -67,57 +97,57 @@ object SiteScreenshotData {
     )
 
     val gym2 = Gym(
-        id = "solinca-light-almada",
-        name = "Solinca Light Almada",
-        address = "R. Joaquim Pires Jorge 18, 2810-083 Almada",
-        website = "https://www.solinca.pt",
-        phone = "+351 930 574 174",
-        rating = 4.5,
-        googleRating = 3.9,
-        reviewCount = 209,
+        id = "ginasio-clube-portugues",
+        name = "Ginásio Clube Português",
+        address = "Praça Ginásio Clube Português 1, 1250-111 Lisboa",
+        website = "https://gcp.pt",
+        phone = "+351 969 293 196",
+        rating = 4.6,
+        googleRating = 4.6,
+        reviewCount = 989,
         type = "gym",
         openState = "Open",
-        city = "Almada",
+        city = "Lisboa",
         country = "Portugal",
-        latitude = 38.6554,
-        longitude = -9.1607,
-        openingHours = weekHours
+        latitude = 38.7216233,
+        longitude = -9.1567611,
+        openingHours = gcpHours
     )
 
     val gym3 = Gym(
-        id = "fitness-up-almada",
-        name = "Fitness UP Almada",
-        address = "R. Garcia de Orta 2, 2800-698 Almada",
-        website = "https://www.fitnessup.pt",
-        phone = "+351 252 023 493",
-        rating = 4.3,
-        googleRating = 3.6,
-        reviewCount = 201,
+        id = "vivagym-marques-pombal",
+        name = "VivaGym Marquês de Pombal",
+        address = "R. Alexandre Herculano 2, 1150-006 Lisboa",
+        website = "https://www.vivagym.com/pt-pt/ginasios/lisboa/lisboa-centro/",
+        phone = null,
+        rating = 4.0,
+        googleRating = 4.0,
+        reviewCount = 959,
         type = "gym",
         openState = "Open",
-        city = "Almada",
+        city = "Lisboa",
         country = "Portugal",
-        latitude = 38.6797,
-        longitude = -9.1573,
-        openingHours = weekHours
+        latitude = 38.7247265,
+        longitude = -9.1463257,
+        openingHours = vivaGymHours
     )
 
     val gym4 = Gym(
-        id = "level-health-club-almada",
-        name = "Level Health Club",
-        address = "R. Marcos de Assunção 8, 2805-290 Almada",
-        website = "https://levelhealthclub.pt",
-        phone = "+351 21 099 5117",
+        id = "holmes-place-palacio-sottomayor",
+        name = "Holmes Place Palácio SottoMayor",
+        address = "Av. Fontes Pereira de Melo 16, 1150-999 Lisboa",
+        website = "https://www.holmesplace.com/pt/pt",
+        phone = null,
         rating = 4.0,
-        googleRating = 3.3,
-        reviewCount = 125,
+        googleRating = 4.0,
+        reviewCount = 1375,
         type = "gym",
         openState = "Open",
-        city = "Almada",
+        city = "Lisboa",
         country = "Portugal",
-        latitude = 38.6742,
-        longitude = -9.1684,
-        openingHours = weekHours
+        latitude = 38.7285322,
+        longitude = -9.1472341,
+        openingHours = holmesPlaceHours
     )
 
     val gyms = listOf(gym, gym2, gym3, gym4)

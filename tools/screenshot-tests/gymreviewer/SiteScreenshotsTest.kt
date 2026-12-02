@@ -62,8 +62,8 @@ class SiteScreenshotsTest {
             ListTabContent(
                 uiState = MapState(hasMapTabBeenEntered = true, visibleBounds = bounds),
                 visibleGyms = SiteScreenshotData.gyms,
-                userLatitude = 38.68,
-                userLongitude = -9.16,
+                userLatitude = 38.7117,
+                userLongitude = -9.1394,
                 userId = "user1",
                 showSuggestGymButton = true,
                 onSortOptionSelected = {},
@@ -98,8 +98,8 @@ class SiteScreenshotsTest {
                 onPullToRefresh = {},
                 onCategorySelected = {},
                 onToggleFavoritesOnly = {},
-                userLat = 38.68,
-                userLng = -9.16,
+                userLat = 38.7117,
+                userLng = -9.1394,
                 isGuest = false
             )
         }
