@@ -135,6 +135,13 @@ function applyTranslations(lang) {
   document.documentElement.setAttribute('lang', currentLang === 'pt-BR' ? 'pt-BR' : currentLang === 'en' ? 'en' : 'pt-PT');
   updateLangButtonLabel(lang);
 
+  // Update localized screenshots based on language
+  document.querySelectorAll('[data-screenshot-base]').forEach(img => {
+    const base = img.getAttribute('data-screenshot-base');
+    const suffix = lang === 'en' ? 'en' : lang === 'pt-BR' ? 'br' : 'pt';
+    img.src = `${base}-${suffix}.png`;
+  });
+
   // Update interactive phone mockups to match selected language
   if (typeof initGymMockup === 'function') initGymMockup(lang);
   if (typeof initPollMockup === 'function') initPollMockup(lang);
