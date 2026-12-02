@@ -218,6 +218,64 @@
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
     }
+    .screens-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    .screen-card {
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      transition: transform var(--transition-fast), border-color var(--transition-fast);
+      display: flex;
+      flex-direction: column;
+    }
+    .screen-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(37, 99, 235, 0.45);
+    }
+    .screen-shot {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-bottom: 1px solid var(--border-subtle);
+      object-fit: contain;
+      background: #090d16;
+    }
+    .screen-body {
+      padding: 1.5rem;
+    }
+    .screen-body h3 {
+      font-size: 1.05rem;
+      color: var(--text-main);
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .screen-body p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+    .screen-num {
+      flex-shrink: 0;
+      display: inline-flex;
+      width: 30px;
+      height: 30px;
+      border-radius: var(--radius-sm);
+      background: rgba(37, 99, 235, 0.12);
+      border: 1px solid rgba(37, 99, 235, 0.3);
+      color: var(--color-primary);
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      font-weight: 800;
+      font-family: var(--font-display);
+    }
   </style>
 </head>
 <body>
@@ -355,6 +413,65 @@
           <li data-i18n="gym.details.tech.moderation">✓ <strong>Moderação:</strong> Desktop AdminApp (Compose Desktop)</li>
         </ul>
       </div>
+
+      <!-- Ecrãs da App -->
+      <section id="ecras" class="section" style="margin-top: 4rem;">
+        <span class="section-badge" style="color: var(--color-lime);" data-i18n="gym.landing.screens.badge">App em Funcionamento</span>
+        <h2 class="section-title" style="text-align: center;" data-i18n="gym.landing.screens.title">Ecrãs da App</h2>
+        <p class="section-desc" style="max-width: 760px; margin: 0 auto 3rem;" data-i18n="gym.landing.screens.desc">
+          Capturas de ecrã reais da aplicação Best Gym no Android e iOS.
+        </p>
+
+        <div class="screens-grid">
+          <div class="screen-card">
+            <img src="/bestgym/screens/01-mapa-pt.png" data-screenshot-base="/bestgym/screens/01-mapa" alt="Mapa interativo de ginásios" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">1</span> <span data-i18n="gym.landing.screen1.title">Mapa Interativo</span></h3>
+              <p data-i18n="gym.landing.screen1.desc">Visualização em tempo real de ginásios próximos com status de abertura e distância.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="/bestgym/screens/02-criterios-pt.png" data-screenshot-base="/bestgym/screens/02-criterios" alt="Avaliação em 19 critérios" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">2</span> <span data-i18n="gym.landing.screen2.title">Matriz de 19 Critérios</span></h3>
+              <p data-i18n="gym.landing.screen2.desc">Avaliação granular sobre limpeza, equipamentos, vestiários e preço.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="/bestgym/screens/03-rankings-pt.png" data-screenshot-base="/bestgym/screens/03-rankings" alt="Rankings e notas unificadas" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">3</span> <span data-i18n="gym.landing.screen3.title">Rankings por Categoria</span></h3>
+              <p data-i18n="gym.landing.screen3.desc">Filtre os melhores espaços por limpeza, custo-benefício ou equipamentos.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="/bestgym/screens/04-unificacao-pt.png" data-screenshot-base="/bestgym/screens/04-unificacao" alt="Notas unificadas Google e Comunidade" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">4</span> <span data-i18n="gym.landing.screen4.title">Notas Unificadas</span></h3>
+              <p data-i18n="gym.landing.screen4.desc">Consolidação transparente entre comunidade Best Gym e Google Reviews.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="/bestgym/screens/05-premium-pt.png" data-screenshot-base="/bestgym/screens/05-premium" alt="Versão Premium" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">5</span> <span data-i18n="gym.landing.screen5.title">Versão Premium</span></h3>
+              <p data-i18n="gym.landing.screen5.desc">Sem anúncios e pesquisa avançada por área do mapa (Search Here).</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="/bestgym/screens/06-perfil-pt.png" data-screenshot-base="/bestgym/screens/06-perfil" alt="Modo Convidado e Perfil" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">6</span> <span data-i18n="gym.landing.screen6.title">Modo Convidado & Perfil</span></h3>
+              <p data-i18n="gym.landing.screen6.desc">Acesso imediato e sincronização segura entre dispositivos.</p>
+            </div>
+          </div>
+        </div>
+      </section>
     </section>
 
     <!-- Comparison Table -->
