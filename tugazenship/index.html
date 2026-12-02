@@ -225,8 +225,11 @@
     }
     .screen-shot {
       width: 100%;
+      height: auto;
       display: block;
       border-bottom: 1px solid var(--border-subtle);
+      object-fit: contain;
+      background: #090d16;
     }
     .screen-body {
       padding: 1.5rem;
@@ -278,7 +281,7 @@
     }
     .screen-caption strong { color: var(--color-lime); font-family: 'SFMono-Regular', Consolas, monospace; }
   </style>
-  <script type="module" crossorigin src="/assets/main-0TUh99ih.js"></script>
+  <script type="module" crossorigin src="/assets/main-BhoAB2Ri.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/main-f3l399uc.css">
   <link rel="stylesheet" crossorigin href="/assets/mockups-RXnLx3u9.css">
 </head>
@@ -411,7 +414,7 @@
 
       <div class="screens-grid">
         <div class="screen-card">
-          <img src="/tugazenship/screens/01-onboarding.png" alt="Ecrã de boas-vindas com introdução passo a passo" class="screen-shot" loading="lazy">
+          <img src="/tugazenship/screens/01-onboarding-pt.png" data-screenshot-base="/tugazenship/screens/01-onboarding" alt="Ecrã de boas-vindas com introdução passo a passo" class="screen-shot" loading="lazy">
           <div class="screen-body">
             <h3><span class="screen-num">1</span> <span data-i18n="tugazenship.landing.screen1.title">Boas-vindas</span></h3>
             <p data-i18n="tugazenship.landing.screen1.desc">Introdução em 4 passos que explica como adicionar o código de acesso e acompanhar o processo de nacionalidade em tempo real.</p>
@@ -423,7 +426,7 @@
         </div>
 
         <div class="screen-card">
-          <img src="/tugazenship/screens/02-login.png" alt="Ecrã de autenticação com Google, Microsoft e convidado" class="screen-shot" loading="lazy">
+          <img src="/tugazenship/screens/02-login-pt.png" data-screenshot-base="/tugazenship/screens/02-login" alt="Ecrã de autenticação com Google, Microsoft e convidado" class="screen-shot" loading="lazy">
           <div class="screen-body">
             <h3><span class="screen-num">2</span> <span data-i18n="tugazenship.landing.screen2.title">Autenticação</span></h3>
             <p data-i18n="tugazenship.landing.screen2.desc">Entrada segura com <strong>Google</strong> ou <strong>Microsoft</strong> via Firebase Auth, ou acesso como convidado.</p>
@@ -435,7 +438,7 @@
         </div>
 
         <div class="screen-card">
-          <img src="/tugazenship/screens/03-home.png" alt="Painel com a lista de processos registados" class="screen-shot" loading="lazy">
+          <img src="/tugazenship/screens/03-home-pt.png" data-screenshot-base="/tugazenship/screens/03-home" alt="Painel com a lista de processos registados" class="screen-shot" loading="lazy">
           <div class="screen-body">
             <h3><span class="screen-num">3</span> <span data-i18n="tugazenship.landing.screen3.title">Meus Processos</span></h3>
             <p data-i18n="tugazenship.landing.screen3.desc">Painel central com todos os processos: artigo, número de protocolo, requerente, conservatória e data de submissão.</p>
@@ -447,7 +450,7 @@
         </div>
 
         <div class="screen-card">
-          <img src="/tugazenship/screens/04-novo-processo.png" alt="Escolha entre preenchimento manual ou portal da justiça" class="screen-shot" loading="lazy">
+          <img src="/tugazenship/screens/04-novo-processo-pt.png" data-screenshot-base="/tugazenship/screens/04-novo-processo" alt="Escolha entre preenchimento manual ou portal da justiça" class="screen-shot" loading="lazy">
           <div class="screen-body">
             <h3><span class="screen-num">4</span> <span data-i18n="tugazenship.landing.screen4.title">Adicionar Processo</span></h3>
             <p data-i18n="tugazenship.landing.screen4.desc">Dois modos de introdução: <strong>manual</strong> (preencher os dados) ou <strong>portal da Justiça</strong> (recolha automática).</p>
@@ -459,7 +462,7 @@
         </div>
 
         <div class="screen-card">
-          <img src="/tugazenship/screens/05-estado.png" alt="Estado atual do processo e previsão de conclusão" class="screen-shot" loading="lazy">
+          <img src="/tugazenship/screens/05-estado-pt.png" data-screenshot-base="/tugazenship/screens/05-estado" alt="Estado atual do processo e previsão de conclusão" class="screen-shot" loading="lazy">
           <div class="screen-body">
             <h3><span class="screen-num">5</span> <span data-i18n="tugazenship.landing.screen5.title">Estado & Previsão</span></h3>
             <p data-i18n="tugazenship.landing.screen5.desc">Estado atual do processo no IRN com <strong>data estimada de conclusão</strong> e dias de atraso.</p>
@@ -471,7 +474,7 @@
         </div>
 
         <div class="screen-card">
-          <img src="/tugazenship/screens/06-conservatorias.png" alt="Lista de conservatórias com contactos" class="screen-shot" loading="lazy">
+          <img src="/tugazenship/screens/06-conservatorias-pt.png" data-screenshot-base="/tugazenship/screens/06-conservatorias" alt="Lista de conservatórias com contactos" class="screen-shot" loading="lazy">
           <div class="screen-body">
             <h3><span class="screen-num">6</span> <span data-i18n="tugazenship.landing.screen6.title">Conservatórias</span></h3>
             <p data-i18n="tugazenship.landing.screen6.desc">Diretório de conservatórias com pesquisa por distrito ou serviço, morada, telefone e email.</p>
@@ -483,7 +486,7 @@
         </div>
 
         <div class="screen-card">
-          <img src="/tugazenship/screens/07-artigos.png" alt="Lista de artigos da lei da nacionalidade" class="screen-shot" loading="lazy">
+          <img src="/tugazenship/screens/07-artigos-pt.png" data-screenshot-base="/tugazenship/screens/07-artigos" alt="Lista de artigos da lei da nacionalidade" class="screen-shot" loading="lazy">
           <div class="screen-body">
             <h3><span class="screen-num">7</span> <span data-i18n="tugazenship.landing.screen7.title">Guia de Artigos</span></h3>
             <p data-i18n="tugazenship.landing.screen7.desc">Lista dos artigos da Lei da Nacionalidade com a respetiva descrição (1.c Ius Soli, 1.d Netos, entre outros).</p>
@@ -495,7 +498,7 @@
         </div>
 
         <div class="screen-card">
-          <img src="/tugazenship/screens/08-requisitos.png" alt="Requisitos e prazos de um artigo" class="screen-shot" loading="lazy">
+          <img src="/tugazenship/screens/08-requisitos-pt.png" data-screenshot-base="/tugazenship/screens/08-requisitos" alt="Requisitos e prazos de um artigo" class="screen-shot" loading="lazy">
           <div class="screen-body">
             <h3><span class="screen-num">8</span> <span data-i18n="tugazenship.landing.screen8.title">Requisitos & Prazos</span></h3>
             <p data-i18n="tugazenship.landing.screen8.desc">Requisitos e prazos associados a cada artigo, com a conservatória e a data de submissão.</p>

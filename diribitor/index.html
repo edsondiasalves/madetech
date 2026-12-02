@@ -199,8 +199,66 @@
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
     }
+    .screens-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    .screen-card {
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      transition: transform var(--transition-fast), border-color var(--transition-fast);
+      display: flex;
+      flex-direction: column;
+    }
+    .screen-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(132, 204, 22, 0.45);
+    }
+    .screen-shot {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-bottom: 1px solid var(--border-subtle);
+      object-fit: contain;
+      background: #090d16;
+    }
+    .screen-body {
+      padding: 1.5rem;
+    }
+    .screen-body h3 {
+      font-size: 1.05rem;
+      color: var(--text-main);
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .screen-body p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+    .screen-num {
+      flex-shrink: 0;
+      display: inline-flex;
+      width: 30px;
+      height: 30px;
+      border-radius: var(--radius-sm);
+      background: rgba(132, 204, 22, 0.12);
+      border: 1px solid rgba(132, 204, 22, 0.3);
+      color: var(--color-lime);
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      font-weight: 800;
+      font-family: var(--font-display);
+    }
   </style>
-  <script type="module" crossorigin src="/assets/main-0TUh99ih.js"></script>
+  <script type="module" crossorigin src="/assets/main-BhoAB2Ri.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/main-f3l399uc.css">
   <link rel="stylesheet" crossorigin href="/assets/mockups-RXnLx3u9.css">
 </head>
@@ -303,6 +361,65 @@
           <p data-i18n="scrutinium.landing.feat6.desc">Sem recolha de dados pessoais identificáveis. Os votos são agregados e protegidos por cifragem sem associação direta à identidade do utilizador.</p>
         </div>
       </div>
+
+      <!-- Ecrãs da App -->
+      <section id="ecras" class="section" style="margin-top: 4rem;">
+        <span class="section-badge" style="color: var(--color-lime);" data-i18n="scrutinium.landing.screens.badge">App em Funcionamento</span>
+        <h2 class="section-title" style="text-align: center;" data-i18n="scrutinium.landing.screens.title">Ecrãs da App</h2>
+        <p class="section-desc" style="max-width: 760px; margin: 0 auto 3rem;" data-i18n="scrutinium.landing.screens.desc">
+          Capturas de ecrã reais da aplicação nativa executada num dispositivo Android.
+        </p>
+
+        <div class="screens-grid">
+          <div class="screen-card">
+            <img src="/diribitor/screens/01-vote-pt.png" data-screenshot-base="/diribitor/screens/01-vote" alt="Votação na Pergunta do Dia" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">1</span> <span data-i18n="scrutinium.landing.screen1.title">Pergunta do Dia</span></h3>
+              <p data-i18n="scrutinium.landing.screen1.desc">Votação rápida A ou B com visualização imediata dos resultados percentuais em direto.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="/diribitor/screens/02-results-pt.png" data-screenshot-base="/diribitor/screens/02-results" alt="Resultados e estatísticas demográficas" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">2</span> <span data-i18n="scrutinium.landing.screen2.title">Resultados Demográficos</span></h3>
+              <p data-i18n="scrutinium.landing.screen2.desc">Análise cruzada por género, idade, continente e orientação política.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="/diribitor/screens/03-upcoming-pt.png" data-screenshot-base="/diribitor/screens/03-upcoming" alt="Perguntas candidatas" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">3</span> <span data-i18n="scrutinium.landing.screen3.title">Perguntas Candidatas</span></h3>
+              <p data-i18n="scrutinium.landing.screen3.desc">Decisão participativa da comunidade sobre qual questão será a próxima Pergunta do Dia.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="/diribitor/screens/04-history-pt.png" data-screenshot-base="/diribitor/screens/04-history" alt="Histórico estatístico" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">4</span> <span data-i18n="scrutinium.landing.screen4.title">Histórico de Questões</span></h3>
+              <p data-i18n="scrutinium.landing.screen4.desc">Arquivo ilimitado de perguntas anteriores para análise de tendências ao longo do tempo.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="/diribitor/screens/05-submit-pt.png" data-screenshot-base="/diribitor/screens/05-submit" alt="Submissão de questões" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">5</span> <span data-i18n="scrutinium.landing.screen5.title">Submissão de Questões</span></h3>
+              <p data-i18n="scrutinium.landing.screen5.desc">Proposta de novas perguntas para moderação e votação comunitária.</p>
+            </div>
+          </div>
+
+          <div class="screen-card">
+            <img src="/diribitor/screens/06-privacy-pt.png" data-screenshot-base="/diribitor/screens/06-privacy" alt="Privacidade e modo convidado" class="screen-shot" loading="lazy">
+            <div class="screen-body">
+              <h3><span class="screen-num">6</span> <span data-i18n="scrutinium.landing.screen6.title">Privacidade & Modo Convidado</span></h3>
+              <p data-i18n="scrutinium.landing.screen6.desc">Votação anónima cifrada e exploração sem obrigatoriedade de conta.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <div class="tech-stack-box">
         <h3 style="font-size: 1.5rem; margin-bottom: 1rem;" class="gradient-text-accent" data-i18n="scrutinium.landing.tech.title">Arquitetura & Tecnologia</h3>
